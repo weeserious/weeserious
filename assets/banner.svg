@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300">
+  <rect width="1280" height="300" fill="#1e3a5f"/>
+  <rect x="0" y="292" width="1280" height="8" fill="#0f766e"/>
+  <g font-family="Consolas, 'Roboto Mono', 'Courier New', monospace">
+    <text x="64" y="78" font-size="16" fill="#5eead4" letter-spacing="3">// weeserious · Nairobi, Kenya</text>
+  </g>
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <text x="62" y="148" font-size="64" font-weight="800" fill="#ffffff" letter-spacing="1">ELVIS KARANJA</text>
+    <text x="64" y="192" font-size="24" fill="#cbd5e1">Backend &amp; DevOps Engineer</text>
+  </g>
+  <g font-family="Consolas, 'Roboto Mono', 'Courier New', monospace" font-size="14">
+    <rect x="64" y="224" width="44" height="28" fill="#0f766e"/><text x="76" y="243" fill="#fff">Go</text>
+    <rect x="114" y="224" width="56" height="28" fill="#0f766e"/><text x="126" y="243" fill="#fff">Java</text>
+    <rect x="176" y="224" width="74" height="28" fill="#0f766e"/><text x="188" y="243" fill="#fff">Python</text>
+    <rect x="256" y="224" width="102" height="28" fill="#152a45"/><text x="268" y="243" fill="#fff">Terraform</text>
+    <rect x="364" y="224" width="110" height="28" fill="#152a45"/><text x="376" y="243" fill="#fff">Kubernetes</text>
+    <rect x="480" y="224" width="74" height="28" fill="#152a45"/><text x="492" y="243" fill="#fff">Kafka</text>
+    <rect x="560" y="224" width="118" height="28" fill="#152a45"/><text x="572" y="243" fill="#fff">PostgreSQL</text>
+  </g>
+  <g font-family="Consolas, 'Roboto Mono', 'Courier New', monospace" font-size="15">
+    <rect x="800" y="56" width="416" height="196" fill="#152a45"/>
+    <text x="824" y="92" fill="#94a3b8">// from my projects' tests</text>
+    <text x="824" y="132" fill="#e2e8f0">money lost in 3,000 transfers</text><text x="1192" y="132" fill="#5eead4" text-anchor="end">0</text>
+    <text x="824" y="166" fill="#e2e8f0">cloud keys stored in CI</text><text x="1192" y="166" fill="#5eead4" text-anchor="end">0</text>
+    <text x="824" y="200" fill="#e2e8f0">ISO 8583 messages / sec</text><text x="1192" y="200" fill="#5eead4" text-anchor="end">13,000+</text>
+    <text x="824" y="232" fill="#64748b">details in each repo</text>
+  </g>
+</svg>
