@@ -7,24 +7,24 @@ accounting and payroll.
 These are my own projects. They're running at
 [elkardev.co.ke](https://portfolio.elkardev.co.ke) if you want to try them.
 
-**[Platform](https://github.com/weeserious/platform)** ([live](https://platform.elkardev.co.ke))
+**[Platform](https://github.com/weeserious/platform)** ([live](https://platform.elkardev.co.ke))<br>
 A small Kubernetes (k3s) setup on a VPS that hosts all the projects here.
 Pushing to main runs the tests, builds the image and Argo CD deploys it.
 Prometheus, Grafana and Loki for monitoring and logs.
 
-**[Mkoba](https://github.com/weeserious/mkoba)** ([live](https://mkoba.elkardev.co.ke))
+**[Mkoba](https://github.com/weeserious/mkoba)** ([live](https://mkoba.elkardev.co.ke))<br>
 A wallet API in Go with Postgres and Kafka. Accounts, deposits and transfers,
 with traces in Jaeger so you can see each transfer go through the system.
 
-**[CoreLink](https://github.com/weeserious/t24)** ([live](https://t24.elkardev.co.ke))
+**[CoreLink](https://github.com/weeserious/t24)** ([live](https://t24.elkardev.co.ke))<br>
 A payment hub in Java / Spring Boot that sits between a bank's channels and
 its core banking system. Handles ISO 8583 and ISO 20022 messages.
 
-**[Lookout](https://github.com/weeserious/lookout)** ([live](https://lookout.elkardev.co.ke))
+**[Lookout](https://github.com/weeserious/lookout)** ([live](https://lookout.elkardev.co.ke))<br>
 A status page in Go. Checks my sites every 30 seconds and sends me a
 Telegram message when one goes down.
 
-**[Savannah Clinic](https://github.com/weeserious/savannah-clinic)** ([live](https://clinic.elkardev.co.ke))
+**[Savannah Clinic](https://github.com/weeserious/savannah-clinic)** ([live](https://clinic.elkardev.co.ke))<br>
 A Django app running on AWS, set up with Terraform and deployed with GitHub
 Actions.
 
