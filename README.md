@@ -16,6 +16,11 @@ Prometheus, Grafana and Loki for monitoring and logs.
 A wallet API in Go with Postgres and Kafka. Accounts, deposits and transfers,
 with traces in Jaeger so you can see each transfer go through the system.
 
+**[Kinga](https://github.com/weeserious/kinga)** ([live](https://soc.elkardev.co.ke))<br>
+Security monitoring for the server above. It reads the SSH, firewall and web
+logs, runs detection rules mapped to MITRE ATT&CK, and groups what it finds
+into incidents. The dashboard shows the real attacks hitting the server.
+
 **[CoreLink](https://github.com/weeserious/t24)** ([live](https://t24.elkardev.co.ke))<br>
 A payment hub in Java / Spring Boot that sits between a bank's channels and
 its core banking system. Handles ISO 8583 and ISO 20022 messages.
@@ -29,6 +34,6 @@ A Django app running on AWS, set up with Terraform and deployed with GitHub
 Actions.
 
 **Tools I use most:** Go, Java, Python, PostgreSQL, Kafka, Docker, Kubernetes,
-Terraform, AWS, GitHub Actions.
+Terraform, AWS, GitHub Actions, MITRE ATT&CK.
 
 **Contact:** karanjaelvis429@gmail.com
