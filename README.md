@@ -9,10 +9,11 @@ These are my own projects, in Python and Go. The newer ones are running at
 
 ### Newer projects
 
-**[Clinic Booking](https://github.com/weeserious/clinic-booking)** ([live](https://clinic-booking.elkardev.co.ke/docs))<br>
+**[Clinic Booking](https://github.com/weeserious/clinic-booking)** ([booking site](https://clinic-booking.elkardev.co.ke) · [API reference](https://clinic-booking.elkardev.co.ke/docs))<br>
 A REST API in Python (FastAPI) for booking doctor appointments in 30-minute
-slots, with cancel and reschedule. Postgres stops double booking, and a merged
-pull request runs the tests and deploys with no downtime.
+slots, with cancel and reschedule, plus a booking site for patients. Postgres
+stops double booking, and a merged pull request runs the tests and deploys with
+no downtime.
 
 **[Savannah Clinic](https://github.com/weeserious/savannah-clinic)** ([live](https://clinic.elkardev.co.ke))<br>
 A Django app for registering patients at a community clinic and recording their
